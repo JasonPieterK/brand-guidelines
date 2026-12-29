@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Hurdle symbol, a hurdle on ruler ticks</title>
+  <path id="symbol" fill="#000" fill-rule="evenodd" d="M16 32L240 32L240 96L192 96L192 224L160 224L160 96L96 96L96 224L64 224L64 96L16 96ZM16 176H48V224H16ZM112 176H144V224H112ZM208 176H240V224H208Z"/>
+</svg>

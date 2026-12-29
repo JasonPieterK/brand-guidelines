@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Hurdle short form, U clears the bar</title>
+  <path id="symbol" fill="#000" fill-rule="evenodd" d="M16 64L56 64L56 124L80 124L80 64L120 64L120 240L80 240L80 164L56 164L56 240L16 240ZM136 16L176 16L176 152L200 152L200 16L240 16L240 192L136 192ZM136 208H240V240H136Z"/>
+</svg>

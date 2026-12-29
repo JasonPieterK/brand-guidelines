@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+.env*
+# Working notes of the first five brands
+docs/*
+!docs/decisions.md
+!docs/name-check.md
