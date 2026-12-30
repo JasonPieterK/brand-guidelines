@@ -19,3 +19,12 @@
 | Hurdle | A, Height Marks | `#E3262E` | `#FFFFFF` |
 | Nightjar | C, Perched j | `#050507` | `#CFE0FF` |
 | Barley | A, Parted B | `#2A2118` | `#E3C46A` |
+
+## Embun (30 December 2026)
+
+| Decision | Reason |
+|---|---|
+| Embun shares the surface style of one set of app references | The user asked for the same outlines. It breaks the one-owner rule for surfaces on purpose. |
+| Concept A, Tilted pour. Icon background `#FFC42B`, mark `#FFFFFF` | Reads at 16 px and has the same line, gap and fill as the buttons. |
+| Straw gold accent, dark text on it | White wine. White text on gold fails contrast. |
+| `guidelines.html` shows rendered pages, not live components | No browser was available to check live parts. |

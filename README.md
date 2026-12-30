@@ -1,15 +1,15 @@
 <p align="center"><img src="assets/hero.svg" width="840" alt="brand-guidelines: Same structure. Different character. Every time."></p>
 
 <p align="center">
-<img src="assets/skill.svg" alt="Claude Skill"> <img src="assets/license.svg" alt="License: MIT"> <img src="assets/brands.svg" alt="5 finished brands"> <img src="assets/gate.svg" alt="Contrast checked">
+<img src="assets/skill.svg" alt="Claude Skill"> <img src="assets/license.svg" alt="License: MIT"> <img src="assets/brands.svg" alt="6 finished brands"> <img src="assets/gate.svg" alt="Contrast checked">
 </p>
 
-<p align="center"><a href="#flow">Flow</a> · <a href="#install">Install</a> · <a href="#use">Use</a> · <a href="#example">Five brands</a> · <a href="#rules">Rules</a> · <a href="#files">Files</a> · <a href="#license">License</a></p>
+<p align="center"><a href="#flow">Flow</a> · <a href="#install">Install</a> · <a href="#use">Use</a> · <a href="#example">Six brands</a> · <a href="#rules">Rules</a> · <a href="#files">Files</a> · <a href="#license">License</a></p>
 
 **Ask two agents for a design system and you get two different documents.** This skill gives every brand the same 16 chapters, files, token names and checks, and its own look. For Claude Code.
 
 > [!NOTE]
-> It includes five finished brands. Use one in an app today, or make a new one.
+> It includes six finished brands. Use one in an app today, or make a new one.
 
 <table>
 <tr>
@@ -86,7 +86,7 @@ node ~/.claude/skills/brand-guidelines/tools/build.mjs --pdf tonic
 
 <a name="example"></a>
 
-## <img src="assets/icons/example.svg" width="24" height="24" alt=""> Five brands
+## <img src="assets/icons/example.svg" width="24" height="24" alt=""> Six brands
 
 The apps on the screens are samples with invented data.
 
@@ -96,6 +96,7 @@ The apps on the screens are samples with invented data.
 <a href="brands/hurdle/hurdle-one-page.pdf"><img src="assets/brands/hurdle.jpg" width="48%" alt="Hurdle on one page: logo, screens, colour, type, components and rules"></a>
 <a href="brands/nightjar/nightjar-one-page.pdf"><img src="assets/brands/nightjar.jpg" width="48%" alt="Nightjar on one page: logo, screens, colour, type, components and rules"></a>
 <a href="brands/barley/barley-one-page.pdf"><img src="assets/brands/barley.jpg" width="48%" alt="Barley on one page: logo, screens, colour, type, components and rules"></a>
+<a href="brands/embun/embun-one-page.pdf"><img src="assets/brands/embun.jpg" width="48%" alt="Embun on one page: logo, screens, colour, type, components and rules"></a>
 </p>
 
 | Brand | For | Read | PDF |
@@ -105,6 +106,7 @@ The apps on the screens are samples with invented data.
 | **Hurdle** | Sport, training, timers | [DESIGN.md](brands/hurdle/DESIGN.md) | [one page](brands/hurdle/hurdle-one-page.pdf) · [full](brands/hurdle/guidelines.pdf) |
 | **Nightjar** | Audio, voice, creators | [DESIGN.md](brands/nightjar/DESIGN.md) | [one page](brands/nightjar/nightjar-one-page.pdf) · [full](brands/nightjar/guidelines.pdf) |
 | **Barley** | Money, loans, bills | [DESIGN.md](brands/barley/DESIGN.md) | [one page](brands/barley/barley-one-page.pdf) · [full](brands/barley/guidelines.pdf) |
+| **Embun** | White wine, tasting | [DESIGN.md](brands/embun/DESIGN.md) | [one page](brands/embun/embun-one-page.pdf) · [full](brands/embun/guidelines.pdf) |
 
 <a name="rules"></a>
 
@@ -124,7 +126,7 @@ The apps on the screens are samples with invented data.
 ```text
 SKILL.md      the skill
 templates/    brief, logo kit, tokens, chapters, DESIGN.md, one page
-brands/       five finished brands
+brands/       six finished brands
 tools/        token build, contrast check, PDF, screenshots
 assets/       banner, badges, icons, previews
 ```
@@ -133,4 +135,4 @@ assets/       banner, badges, icons, previews
 
 ## <img src="assets/icons/license.svg" width="24" height="24" alt=""> License
 
-[MIT](LICENSE), except the names and logos of the five brands, which stay with the author. Fonts: SIL Open Font License, see each `fonts/` folder. Icons: [Phosphor Icons](https://phosphoricons.com), MIT, see [assets/icons/LICENSE](assets/icons/LICENSE).
+[MIT](LICENSE), except the names and logos of the brands, which stay with the author. Fonts: SIL Open Font License, see each `fonts/` folder. Icons: [Phosphor Icons](https://phosphoricons.com), MIT, see [assets/icons/LICENSE](assets/icons/LICENSE).

@@ -1,11 +1,11 @@
 ---
 name: brand-guidelines
-description: Use when the user wants brand guidelines, a brand kit, a design system, design tokens or a one-page brand sheet for an app or product, wants a new brand (name, logo, UI style), asks to add a brand to their set, or builds or styles an app with Tonic, Outpost, Hurdle, Nightjar or Barley.
+description: Use when the user wants brand guidelines, a brand kit, a design system, design tokens or a one-page brand sheet for an app or product, wants a new brand (name, logo, UI style), asks to add a brand to their set, or builds or styles an app with Tonic, Outpost, Hurdle, Nightjar, Barley or Embun.
 ---
 
 # Brand guidelines
 
-Every brand from this skill has the same chapters, files, token names and checks. Every brand looks different. **Same structure, different character.** The five finished brands in `brands/` show the required depth and finish.
+Every brand from this skill has the same chapters, files, token names and checks. Every brand looks different. **Same structure, different character.** The finished brands in `brands/` show the required depth and finish.
 
 `<skill>` below is the folder that holds this file.
 
@@ -33,6 +33,7 @@ Every brand from this skill has the same chapters, files, token names and checks
 | Hurdle | Sport, training, timers | Square corners, one loud colour per screen | Tick rulers, and stepped text blocks | Archivo |
 | Nightjar | Audio, voice, creators, AI | Black, pills and circles, cobalt and magenta | Fluted light | Geologica |
 | Barley | Money, loans, bills | Warm paper, earth tones | Film grain, one hairline curve, folder tabs | Instrument Sans |
+| Embun | White wine, tasting, cellar | White, straw gold, soft tint tiles, two-line edges | Two-line edge on solid parts | Inter |
 
 ## Make a brand
 
