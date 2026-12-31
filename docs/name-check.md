@@ -9,7 +9,6 @@ This is a quick web search, 28 December 2026. It is not trademark clearance. Use
 | Hurdle (sport) | [Hurdle](https://builtin.com/company/hurdle), US digital mental health. One directory lists it as acquired. | Medium. Near category. | Hurdle Training |
 | Nightjar (audio, creators) | [Nightjar](https://alternativeto.net/software/nightjar/about/), sleep-story app for iPhone and iPad. | Medium. Audio content. | Nightjar Studio |
 | Barley (finance) | [Barley](https://workleap.com/blog/workleap-acquires-leading-compensation-management-platform-barley-to-build-the-next-generation-of-performance-management), pay-management software, acquired by Workleap in 2025. | Medium. Near category. | Barley Money |
-| Embun (white wine), searched 30 December 2026 | No white wine with this name found. Embun is a common Indonesian word, so other businesses use it. | Not known. Search DJKI before launch. | |
 
 ## Not checked
 - Trademark databases (USPTO, EUIPO, DJKI).
